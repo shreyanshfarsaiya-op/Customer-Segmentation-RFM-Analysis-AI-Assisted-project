@@ -94,7 +94,10 @@ Break-even uplift = cost per contact / ((1 − natural rate) × revenue per retu
 
 | Page 1: Overview | Page 2: Segment Economics | Page 3: ROI Ranking |
 |---|---|---|
-| ![Overview](images/01_overview.png) | ![Segment economics](images/02_segment_economics.png) | ![ROI ranking](images/03_roi_ranking.png) |
+| <img width="1201" height="677" alt="Overview" src="https://github.com/user-attachments/assets/54e6b790-5ed6-4d38-a918-6bc0d145cffc" />
+ | <img width="1197" height="668" alt="Segment Economics" src="https://github.com/user-attachments/assets/30b49654-f51e-47ec-8fee-2ed83e159b68" />
+ | <img width="1197" height="670" alt="ROI Ranking" src="https://github.com/user-attachments/assets/c4709389-d129-4f39-9519-909d44c92494" />
+ |
 
 ### Segment profile (current segments, 5,852 customers)
 
@@ -196,4 +199,4 @@ PROJECT_DOCUMENTATION.md
 ## Author
 
 **Shreyansh** | Data Analyst (fresher)
-GitHub: `[your-username]` · LinkedIn: `[your-link]`
+GitHub: `shreyanshfarsaiya-op` · LinkedIn: `linkedin.com/in/shreyansh-farsaiya-a99503324`
